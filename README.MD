@@ -10,7 +10,7 @@ You'll need Visual Studio 2026 with the _Desktop development with C++_ workload 
 
 ## Changes
 
-The source code has been updated to use Visual Studio 2026, retargeted to the latest Windows SDK, and to fix a compilation error. All project settings have been updated to remove the `/Gm` compiler options, as this is deprecated and causes noisy compiler warnings when building the solution. The original untouched VS files that came with the book's CD can be found in earlier commits.
+The source code has been updated to use Visual Studio 2026, retargeted to the latest Windows SDK, and to fix a compilation error. All project settings have been updated to remove the `/Gm` compiler option, as this is deprecated and caused noisy compiler warnings when building the solution. The original untouched VS files that came with the book's CD can be found in earlier commits.
 
 ## Building
 
