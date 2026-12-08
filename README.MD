@@ -10,11 +10,11 @@ You'll need Visual Studio 2026 with the _Desktop development with C++_ workload 
 
 ## Changes
 
-The source code has been updated to use Visual Studio 2026, retargeted to the latest Windows SDK, and to fix a compilation error. All project settings have been updated to remove the `/Gm` compiler option, as this is deprecated and caused noisy compiler warnings when building the solution. The original untouched VS files that came with the book's CD can be found in earlier commits.
+The source code has been updated to use Visual Studio 2026, retargeted to the latest Windows SDK, and to fix a compilation error. All project settings have been updated to remove the `/Gm` compiler option, as this is deprecated and caused noisy compiler warnings when building the solution. If for some reason you really need them, the original untouched VS files that came with the book's CD can be found in the earliest commits.
 
-## Building
+## Building and running
 
-You'll need Visual Studio 2026 with the the _Desktop development with C++_ workload, alongside the _C++ MFC for x64/x86 (Latest MSVC)_ Visual Studio component (the MFC components are not installed by default in newer versions of Visual Studio).
+You'll need Visual Studio 2026 with the the _Desktop development with C++_ workload, alongside the _C++ MFC for x64/x86 (Latest MSVC)_ Visual Studio component (the MFC components are not installed by default in newer versions of Visual Studio). Once you've satisfied these requirements, you can open the `Windows via C++.sln` solution file and build and run all the samples.
 
 ## Considerations
 
