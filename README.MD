@@ -14,13 +14,11 @@ The source code has been updated to use Visual Studio 2026, retargeted to the la
 
 ## Building
 
-You'll need Visual Studio 2026 with the the _Desktop development with C++_ workloads with the _C++ MFC for x64/x86 (Latest MSVC)_ component also selected.
+You'll need Visual Studio 2026 with the the _Desktop development with C++_ workload, alongside the _C++ MFC for x64/x86 (Latest MSVC)_ Visual Studio component (the MFC components are not installed by default in newer versions of Visual Studio).
 
 ## Considerations
 
-All samples still function (as of the time of this writing), but some samples may generate deprecation and security warnings upon compilation, and I recommend you heed those warnings if you intend to use any code in production. Remember this is decades old Win32 code -- depending on what you're trying to do, more modern approaches such as [the C++ standard library](https://en.cppreference.com/w/cpp/header), [C++/WinRT](https://learn.microsoft.com/en-us/windows/uwp/cpp-and-winrt-apis/), [wxWidgets](https://www.wxwidgets.org/), [Boost](https://www.boost.org/), or [POCO C++](https://pocoproject.org/) may be more appropriate.
-
-When using any Win32 code from this repo in production, don't simply copy-paste code; consult the book to understand the code and also review the [Windows API Index](https://docs.microsoft.com/en-us/windows/win32/apiindex/windows-api-list) for relevant and updated API usage notes. It's important to note that this book was written pre-Windows 10 (which, alongside Windows 11, changed a lot about Windows), so while it's still an invaluable resource to learn from, some parts of it may no longer reflect Windows' actual internal functionality.
+All samples still function (as of the time of this writing), but some samples may generate deprecation and security warnings upon compilation, and I recommend you heed those warnings if you intend to use any code in production. Remember this is decades old Win32 code from the era of Windows Vista and Windows Server 2008 -- don't simply copy-paste code in production apps without understanding it. Consult the book to understand the code and also review the [Windows API Index](https://docs.microsoft.com/en-us/windows/win32/apiindex/windows-api-list) for relevant and updated API usage notes. It's important to note that this book was written pre-Windows 10 (which, alongside Windows 11, changed a lot about Windows), so while it's still an invaluable resource to learn from, some parts of it may no longer reflect Windows' actual internal functionality.
 
 ### Considerations for specific samples
 
